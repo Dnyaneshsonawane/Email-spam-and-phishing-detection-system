@@ -1,0 +1,234 @@
+2025-03-26 15:31:28,888 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-26 15:31:28,888 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-26 15:31:28,890 - INFO -  * Restarting with stat
+2025-03-26 15:31:31,058 - WARNING -  * Debugger is active!
+2025-03-26 15:31:31,066 - INFO -  * Debugger PIN: 120-047-835
+2025-03-26 15:31:40,476 - INFO - 127.0.0.1 - - [26/Mar/2025 15:31:40] "GET / HTTP/1.1" 200 -
+2025-03-26 15:31:40,605 - INFO - 127.0.0.1 - - [26/Mar/2025 15:31:40] "GET /static/style.css HTTP/1.1" 200 -
+2025-03-26 15:31:40,630 - INFO - 127.0.0.1 - - [26/Mar/2025 15:31:40] "GET /static/script.js HTTP/1.1" 200 -
+2025-03-26 15:31:40,653 - INFO - 127.0.0.1 - - [26/Mar/2025 15:31:40] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-26 15:33:16,574 - INFO - 127.0.0.1 - - [26/Mar/2025 15:33:16] "POST /scan HTTP/1.1" 200 -
+2025-03-26 15:33:16,626 - INFO - 127.0.0.1 - - [26/Mar/2025 15:33:16] "GET /results HTTP/1.1" 200 -
+2025-03-26 15:33:16,656 - INFO - 127.0.0.1 - - [26/Mar/2025 15:33:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 15:38:43,077 - INFO - 127.0.0.1 - - [26/Mar/2025 15:38:43] "GET /results HTTP/1.1" 200 -
+2025-03-26 15:38:43,114 - INFO - 127.0.0.1 - - [26/Mar/2025 15:38:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 15:38:44,319 - INFO - 127.0.0.1 - - [26/Mar/2025 15:38:44] "GET /results HTTP/1.1" 200 -
+2025-03-26 15:38:44,339 - INFO - 127.0.0.1 - - [26/Mar/2025 15:38:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 15:38:45,469 - INFO - 127.0.0.1 - - [26/Mar/2025 15:38:45] "GET /results HTTP/1.1" 200 -
+2025-03-26 15:38:45,506 - INFO - 127.0.0.1 - - [26/Mar/2025 15:38:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-26 15:38:47,416 - INFO - 127.0.0.1 - - [26/Mar/2025 15:38:47] "GET / HTTP/1.1" 200 -
+2025-03-26 15:42:28,901 - INFO -  * Detected change in 'c:\\Users\\ajink\\OneDrive\\Documents\\spam_mail_detection\\app.py', reloading
+2025-03-26 15:42:29,162 - INFO -  * Restarting with stat
+2025-03-26 15:42:32,141 - INFO - Model accuracy: 0.98
+2025-03-26 15:42:32,154 - WARNING -  * Debugger is active!
+2025-03-26 15:42:32,160 - INFO -  * Debugger PIN: 120-047-835
+2025-03-26 15:43:31,840 - INFO - Model accuracy: 0.98
+2025-03-26 15:43:31,871 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-26 15:43:31,871 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-26 15:43:31,872 - INFO -  * Restarting with stat
+2025-03-26 15:43:34,269 - INFO - Model accuracy: 0.98
+2025-03-26 15:43:34,291 - WARNING -  * Debugger is active!
+2025-03-26 15:43:34,302 - INFO -  * Debugger PIN: 120-047-835
+2025-03-26 15:43:41,603 - INFO - 127.0.0.1 - - [26/Mar/2025 15:43:41] "[33mGET / HTTP/1.1[0m" 404 -
+2025-03-26 15:43:43,505 - INFO - 127.0.0.1 - - [26/Mar/2025 15:43:43] "[33mGET / HTTP/1.1[0m" 404 -
+2025-03-26 15:44:17,141 - INFO - Model accuracy: 0.98
+2025-03-26 15:44:17,176 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-26 15:44:17,176 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-26 15:44:17,179 - INFO -  * Restarting with stat
+2025-03-26 15:44:20,226 - INFO - Model accuracy: 0.98
+2025-03-26 15:44:20,257 - WARNING -  * Debugger is active!
+2025-03-26 15:44:20,276 - INFO -  * Debugger PIN: 120-047-835
+2025-03-26 15:44:25,711 - INFO - 127.0.0.1 - - [26/Mar/2025 15:44:25] "[33mGET / HTTP/1.1[0m" 404 -
+2025-03-26 15:44:39,501 - INFO - 127.0.0.1 - - [26/Mar/2025 15:44:39] "[33mGET / HTTP/1.1[0m" 404 -
+2025-03-26 15:45:34,954 - INFO -  * Detected change in 'c:\\Users\\ajink\\OneDrive\\Documents\\spam_mail_detection\\app.py', reloading
+2025-03-26 15:45:35,319 - INFO -  * Restarting with stat
+2025-03-26 15:45:38,013 - INFO - Model accuracy: 0.98
+2025-03-26 15:45:38,024 - WARNING -  * Debugger is active!
+2025-03-26 15:45:38,031 - INFO -  * Debugger PIN: 120-047-835
+2025-03-26 15:46:44,778 - INFO - 127.0.0.1 - - [26/Mar/2025 15:46:44] "GET / HTTP/1.1" 200 -
+2025-03-26 15:47:51,951 - INFO - Processed 50 emails, found 3 spam
+2025-03-26 15:47:51,952 - INFO - 127.0.0.1 - - [26/Mar/2025 15:47:51] "POST /scan HTTP/1.1" 200 -
+2025-03-26 15:48:08,751 - INFO - 127.0.0.1 - - [26/Mar/2025 15:48:08] "GET /view_spam HTTP/1.1" 200 -
+2025-03-26 15:48:10,561 - INFO - 127.0.0.1 - - [26/Mar/2025 15:48:10] "GET /view_spam HTTP/1.1" 200 -
+2025-03-26 15:53:34,404 - INFO - Spam emails deleted successfully
+2025-03-26 15:53:34,406 - INFO - 127.0.0.1 - - [26/Mar/2025 15:53:34] "POST /delete_spam HTTP/1.1" 200 -
+2025-03-26 15:53:37,568 - INFO - Spam emails deleted successfully
+2025-03-26 15:53:37,569 - INFO - 127.0.0.1 - - [26/Mar/2025 15:53:37] "POST /delete_spam HTTP/1.1" 200 -
+2025-03-26 15:54:08,284 - INFO - Processed 108 emails, found 0 spam
+2025-03-26 15:54:08,287 - INFO - 127.0.0.1 - - [26/Mar/2025 15:54:08] "POST /scan HTTP/1.1" 200 -
+2025-03-26 15:54:13,123 - INFO - Processed 128 emails, found 0 spam
+2025-03-26 15:54:13,125 - INFO - 127.0.0.1 - - [26/Mar/2025 15:54:13] "POST /scan HTTP/1.1" 200 -
+2025-03-26 15:54:16,868 - INFO - 127.0.0.1 - - [26/Mar/2025 15:54:16] "GET /view_inbox HTTP/1.1" 200 -
+2025-03-26 15:54:17,389 - INFO - Processed 137 emails, found 0 spam
+2025-03-26 15:54:17,392 - INFO - 127.0.0.1 - - [26/Mar/2025 15:54:17] "POST /scan HTTP/1.1" 200 -
+2025-03-26 15:58:58,490 - ERROR - Scan failed: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
+2025-03-26 15:58:58,491 - INFO - 127.0.0.1 - - [26/Mar/2025 15:58:58] "POST /scan HTTP/1.1" 200 -
+2025-03-26 15:59:23,485 - ERROR - Scan failed: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
+2025-03-26 15:59:23,487 - INFO - 127.0.0.1 - - [26/Mar/2025 15:59:23] "POST /scan HTTP/1.1" 200 -
+2025-03-26 16:01:20,424 - INFO - Processed 50 emails, found 11 spam
+2025-03-26 16:01:20,425 - INFO - 127.0.0.1 - - [26/Mar/2025 16:01:20] "POST /scan HTTP/1.1" 200 -
+2025-03-26 16:01:27,000 - INFO - 127.0.0.1 - - [26/Mar/2025 16:01:27] "GET /view_inbox HTTP/1.1" 200 -
+2025-03-26 16:01:28,582 - INFO - 127.0.0.1 - - [26/Mar/2025 16:01:28] "GET /view_spam HTTP/1.1" 200 -
+2025-03-26 16:03:45,106 - INFO - 127.0.0.1 - - [26/Mar/2025 16:03:45] "GET /view_spam HTTP/1.1" 200 -
+2025-03-26 16:08:57,631 - ERROR - Scan failed: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
+2025-03-26 16:08:57,632 - INFO - 127.0.0.1 - - [26/Mar/2025 16:08:57] "POST /scan HTTP/1.1" 200 -
+2025-03-26 16:09:08,533 - ERROR - Scan failed: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
+2025-03-26 16:09:08,534 - INFO - 127.0.0.1 - - [26/Mar/2025 16:09:08] "POST /scan HTTP/1.1" 200 -
+2025-03-26 16:09:15,765 - ERROR - Scan failed: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
+2025-03-26 16:09:15,766 - INFO - 127.0.0.1 - - [26/Mar/2025 16:09:15] "POST /scan HTTP/1.1" 200 -
+2025-03-26 16:09:41,266 - ERROR - Scan failed: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
+2025-03-26 16:09:41,267 - INFO - 127.0.0.1 - - [26/Mar/2025 16:09:41] "POST /scan HTTP/1.1" 200 -
+2025-03-26 16:09:47,272 - INFO - 127.0.0.1 - - [26/Mar/2025 16:09:47] "[36mGET / HTTP/1.1[0m" 304 -
+2025-03-26 16:09:47,533 - INFO - 127.0.0.1 - - [26/Mar/2025 16:09:47] "[36mGET / HTTP/1.1[0m" 304 -
+2025-03-26 16:10:56,560 - INFO - Processed 50 emails, found 0 spam
+2025-03-26 16:10:56,561 - INFO - 127.0.0.1 - - [26/Mar/2025 16:10:56] "POST /scan HTTP/1.1" 200 -
+2025-03-26 16:11:58,920 - ERROR - Scan failed: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
+2025-03-26 16:11:58,921 - INFO - 127.0.0.1 - - [26/Mar/2025 16:11:58] "POST /scan HTTP/1.1" 200 -
+2025-03-26 16:12:50,413 - INFO - Processed 50 emails, found 13 spam
+2025-03-26 16:12:50,414 - INFO - 127.0.0.1 - - [26/Mar/2025 16:12:50] "POST /scan HTTP/1.1" 200 -
+2025-03-26 16:12:55,405 - INFO - 127.0.0.1 - - [26/Mar/2025 16:12:55] "GET /view_spam HTTP/1.1" 200 -
+2025-03-26 16:19:35,277 - INFO - 127.0.0.1 - - [26/Mar/2025 16:19:35] "GET /view_inbox HTTP/1.1" 200 -
+2025-03-26 16:22:18,031 - INFO - 127.0.0.1 - - [26/Mar/2025 16:22:18] "GET /view_inbox HTTP/1.1" 200 -
+2025-03-26 16:22:22,264 - INFO - 127.0.0.1 - - [26/Mar/2025 16:22:22] "GET /view_spam HTTP/1.1" 200 -
+2025-03-26 16:23:21,565 - INFO - 127.0.0.1 - - [26/Mar/2025 16:23:21] "[36mGET / HTTP/1.1[0m" 304 -
+2025-03-26 16:23:21,800 - INFO - 127.0.0.1 - - [26/Mar/2025 16:23:21] "[36mGET / HTTP/1.1[0m" 304 -
+2025-03-26 16:23:21,948 - INFO - 127.0.0.1 - - [26/Mar/2025 16:23:21] "[36mGET / HTTP/1.1[0m" 304 -
+2025-03-26 16:23:22,101 - INFO - 127.0.0.1 - - [26/Mar/2025 16:23:22] "[36mGET / HTTP/1.1[0m" 304 -
+2025-03-26 16:23:22,248 - INFO - 127.0.0.1 - - [26/Mar/2025 16:23:22] "[36mGET / HTTP/1.1[0m" 304 -
+2025-03-26 16:23:22,487 - INFO - 127.0.0.1 - - [26/Mar/2025 16:23:22] "[36mGET / HTTP/1.1[0m" 304 -
+2025-03-26 16:23:22,677 - INFO - 127.0.0.1 - - [26/Mar/2025 16:23:22] "[36mGET / HTTP/1.1[0m" 304 -
+2025-03-26 16:23:22,898 - INFO - 127.0.0.1 - - [26/Mar/2025 16:23:22] "[36mGET / HTTP/1.1[0m" 304 -
+2025-03-26 16:24:06,676 - INFO - Processed 50 emails, found 13 spam
+2025-03-26 16:24:06,677 - INFO - 127.0.0.1 - - [26/Mar/2025 16:24:06] "POST /scan HTTP/1.1" 200 -
+2025-03-26 16:24:08,790 - INFO - 127.0.0.1 - - [26/Mar/2025 16:24:08] "GET /view_inbox HTTP/1.1" 200 -
+2025-03-26 16:24:10,076 - INFO - 127.0.0.1 - - [26/Mar/2025 16:24:10] "GET /view_spam HTTP/1.1" 200 -
+2025-03-26 16:24:10,296 - INFO - 127.0.0.1 - - [26/Mar/2025 16:24:10] "GET /view_spam HTTP/1.1" 200 -
+2025-03-26 16:24:23,154 - INFO - 127.0.0.1 - - [26/Mar/2025 16:24:23] "GET /view_inbox HTTP/1.1" 200 -
+2025-03-26 16:24:23,792 - INFO - 127.0.0.1 - - [26/Mar/2025 16:24:23] "GET /view_inbox HTTP/1.1" 200 -
+2025-03-26 16:24:23,987 - INFO - 127.0.0.1 - - [26/Mar/2025 16:24:23] "GET /view_inbox HTTP/1.1" 200 -
+2025-03-26 16:24:24,232 - INFO - 127.0.0.1 - - [26/Mar/2025 16:24:24] "GET /view_inbox HTTP/1.1" 200 -
+2025-03-26 16:24:24,441 - INFO - 127.0.0.1 - - [26/Mar/2025 16:24:24] "GET /view_inbox HTTP/1.1" 200 -
+2025-03-26 16:24:54,634 - INFO - Processed 50 emails, found 13 spam
+2025-03-26 16:24:54,635 - INFO - 127.0.0.1 - - [26/Mar/2025 16:24:54] "POST /scan HTTP/1.1" 200 -
+2025-03-26 16:24:57,206 - INFO - 127.0.0.1 - - [26/Mar/2025 16:24:57] "GET /view_inbox HTTP/1.1" 200 -
+2025-03-26 16:27:07,652 - INFO - 127.0.0.1 - - [26/Mar/2025 16:27:07] "GET /view_inbox HTTP/1.1" 200 -
+2025-03-26 16:29:00,435 - INFO - 127.0.0.1 - - [26/Mar/2025 16:29:00] "[36mGET / HTTP/1.1[0m" 304 -
+2025-03-26 16:29:00,577 - INFO - 127.0.0.1 - - [26/Mar/2025 16:29:00] "[36mGET / HTTP/1.1[0m" 304 -
+2025-03-26 16:29:00,743 - INFO - 127.0.0.1 - - [26/Mar/2025 16:29:00] "[36mGET / HTTP/1.1[0m" 304 -
+2025-03-26 16:29:00,964 - INFO - 127.0.0.1 - - [26/Mar/2025 16:29:00] "[36mGET / HTTP/1.1[0m" 304 -
+2025-03-26 16:29:37,844 - INFO - Processed 50 emails, found 13 spam
+2025-03-26 16:29:37,845 - INFO - 127.0.0.1 - - [26/Mar/2025 16:29:37] "POST /scan HTTP/1.1" 200 -
+2025-03-26 17:12:53,212 - INFO - Model accuracy: 0.98
+2025-03-26 17:12:53,253 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-26 17:12:53,253 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-26 17:12:53,256 - INFO -  * Restarting with stat
+2025-03-26 17:12:55,233 - INFO - Model accuracy: 0.98
+2025-03-26 17:12:55,244 - WARNING -  * Debugger is active!
+2025-03-26 17:12:55,270 - INFO -  * Debugger PIN: 488-374-298
+2025-03-26 20:01:43,587 - INFO - Model accuracy: 0.98
+2025-03-26 20:01:43,611 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-26 20:01:43,611 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-26 20:01:43,613 - INFO -  * Restarting with stat
+2025-03-26 20:01:44,879 - INFO - Model accuracy: 0.98
+2025-03-26 20:01:44,887 - WARNING -  * Debugger is active!
+2025-03-26 20:01:44,894 - INFO -  * Debugger PIN: 488-374-298
+2025-03-26 20:03:18,843 - INFO - 127.0.0.1 - - [26/Mar/2025 20:03:18] "GET / HTTP/1.1" 200 -
+2025-03-26 20:03:20,083 - INFO - 127.0.0.1 - - [26/Mar/2025 20:03:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-26 20:04:27,428 - ERROR - Scan failed: [Errno 11001] getaddrinfo failed
+2025-03-26 20:04:27,430 - INFO - 127.0.0.1 - - [26/Mar/2025 20:04:27] "POST /scan HTTP/1.1" 200 -
+2025-03-26 20:05:48,359 - INFO - Processed 50 emails, found 0 spam
+2025-03-26 20:05:48,360 - INFO - 127.0.0.1 - - [26/Mar/2025 20:05:48] "POST /scan HTTP/1.1" 200 -
+2025-03-26 20:08:44,270 - ERROR - Scan failed: [Errno 11001] getaddrinfo failed
+2025-03-26 20:08:44,271 - INFO - 127.0.0.1 - - [26/Mar/2025 20:08:44] "POST /scan HTTP/1.1" 200 -
+2025-03-26 20:09:16,217 - ERROR - Scan failed: [Errno 11001] getaddrinfo failed
+2025-03-26 20:09:16,218 - INFO - 127.0.0.1 - - [26/Mar/2025 20:09:16] "POST /scan HTTP/1.1" 200 -
+2025-03-26 20:09:28,148 - INFO - 127.0.0.1 - - [26/Mar/2025 20:09:28] "GET /view_inbox HTTP/1.1" 200 -
+2025-03-26 20:09:56,072 - INFO - Processed 50 emails, found 0 spam
+2025-03-26 20:09:56,072 - INFO - 127.0.0.1 - - [26/Mar/2025 20:09:56] "POST /scan HTTP/1.1" 200 -
+2025-03-26 20:26:35,956 - INFO - Model accuracy: 0.98
+2025-03-26 20:26:35,982 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-26 20:26:35,982 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-26 20:26:35,984 - INFO -  * Restarting with stat
+2025-03-26 20:26:37,246 - INFO - Model accuracy: 0.98
+2025-03-26 20:26:37,253 - WARNING -  * Debugger is active!
+2025-03-26 20:26:37,261 - INFO -  * Debugger PIN: 488-374-298
+2025-03-26 20:27:33,845 - INFO - 127.0.0.1 - - [26/Mar/2025 20:27:33] "GET / HTTP/1.1" 200 -
+2025-03-26 20:27:33,935 - INFO - 127.0.0.1 - - [26/Mar/2025 20:27:33] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-26 20:28:44,005 - INFO - Processed 50 emails, found 0 spam
+2025-03-26 20:28:44,006 - INFO - 127.0.0.1 - - [26/Mar/2025 20:28:44] "POST /scan HTTP/1.1" 200 -
+2025-03-26 20:31:17,310 - INFO - Processed 50 emails, found 7 spam
+2025-03-26 20:31:17,312 - INFO - 127.0.0.1 - - [26/Mar/2025 20:31:17] "POST /scan HTTP/1.1" 200 -
+2025-03-26 20:31:51,017 - INFO - 127.0.0.1 - - [26/Mar/2025 20:31:51] "GET /view_spam HTTP/1.1" 200 -
+2025-03-26 21:52:36,636 - INFO - Model accuracy: 0.98
+2025-03-26 21:52:36,674 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-26 21:52:36,674 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-26 21:52:36,677 - INFO -  * Restarting with stat
+2025-03-26 21:52:38,640 - INFO - Model accuracy: 0.98
+2025-03-26 21:52:38,656 - WARNING -  * Debugger is active!
+2025-03-26 21:52:38,683 - INFO -  * Debugger PIN: 488-374-298
+2025-03-26 21:53:52,265 - INFO - 127.0.0.1 - - [26/Mar/2025 21:53:52] "GET / HTTP/1.1" 200 -
+2025-03-26 21:53:53,831 - INFO - 127.0.0.1 - - [26/Mar/2025 21:53:53] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-26 21:56:46,757 - INFO - Processed 110 emails, found 23 spam
+2025-03-26 21:56:46,760 - INFO - 127.0.0.1 - - [26/Mar/2025 21:56:46] "POST /scan HTTP/1.1" 200 -
+2025-03-26 21:56:56,173 - INFO - Processed 129 emails, found 26 spam
+2025-03-26 21:56:56,175 - INFO - 127.0.0.1 - - [26/Mar/2025 21:56:56] "POST /scan HTTP/1.1" 200 -
+2025-03-26 21:57:10,200 - INFO - Processed 159 emails, found 35 spam
+2025-03-26 21:57:10,203 - INFO - 127.0.0.1 - - [26/Mar/2025 21:57:10] "POST /scan HTTP/1.1" 200 -
+2025-03-26 21:57:13,754 - INFO - 127.0.0.1 - - [26/Mar/2025 21:57:13] "GET /view_inbox HTTP/1.1" 200 -
+2025-03-26 21:57:15,422 - INFO - Processed 165 emails, found 35 spam
+2025-03-26 21:57:15,425 - INFO - 127.0.0.1 - - [26/Mar/2025 21:57:15] "POST /scan HTTP/1.1" 200 -
+2025-03-26 21:57:40,678 - INFO - 127.0.0.1 - - [26/Mar/2025 21:57:40] "GET /view_spam HTTP/1.1" 200 -
+2025-03-26 22:04:19,528 - INFO - 127.0.0.1 - - [26/Mar/2025 22:04:19] "GET / HTTP/1.1" 200 -
+2025-03-26 22:05:57,337 - INFO - Processed 50 emails, found 10 spam
+2025-03-26 22:05:57,339 - INFO - 127.0.0.1 - - [26/Mar/2025 22:05:57] "POST /scan HTTP/1.1" 200 -
+2025-03-26 22:08:18,472 - INFO - 127.0.0.1 - - [26/Mar/2025 22:08:18] "GET /view_spam HTTP/1.1" 200 -
+2025-03-26 22:12:26,648 - INFO - Processed 50 emails, found 10 spam
+2025-03-26 22:12:26,650 - INFO - 127.0.0.1 - - [26/Mar/2025 22:12:26] "POST /scan HTTP/1.1" 200 -
+2025-03-26 22:22:01,912 - INFO - Processed 50 emails, found 10 spam
+2025-03-26 22:22:01,914 - INFO - 127.0.0.1 - - [26/Mar/2025 22:22:01] "POST /scan HTTP/1.1" 200 -
+2025-03-26 22:22:57,828 - INFO - 127.0.0.1 - - [26/Mar/2025 22:22:57] "GET / HTTP/1.1" 200 -
+2025-03-26 22:23:50,472 - ERROR - Scan failed: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
+2025-03-26 22:23:50,473 - INFO - 127.0.0.1 - - [26/Mar/2025 22:23:50] "POST /scan HTTP/1.1" 200 -
+2025-03-26 22:24:21,068 - ERROR - Scan failed: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
+2025-03-26 22:24:21,069 - INFO - 127.0.0.1 - - [26/Mar/2025 22:24:21] "POST /scan HTTP/1.1" 200 -
+2025-03-26 22:26:01,169 - INFO - Processed 50 emails, found 10 spam
+2025-03-26 22:26:01,171 - INFO - 127.0.0.1 - - [26/Mar/2025 22:26:01] "POST /scan HTTP/1.1" 200 -
+2025-03-26 22:27:14,895 - INFO - 127.0.0.1 - - [26/Mar/2025 22:27:14] "GET /view_spam HTTP/1.1" 200 -
+2025-03-26 22:30:25,771 - INFO - 127.0.0.1 - - [26/Mar/2025 22:30:25] "GET /view_spam HTTP/1.1" 200 -
+2025-03-26 22:30:28,716 - INFO - 127.0.0.1 - - [26/Mar/2025 22:30:28] "GET /view_inbox HTTP/1.1" 200 -
+2025-03-26 22:31:16,285 - INFO - 127.0.0.1 - - [26/Mar/2025 22:31:16] "GET /view_spam HTTP/1.1" 200 -
+2025-03-26 23:18:30,049 - INFO -  * Detected change in 'c:\\Users\\Kshitij\\Desktop\\email_spam_classifier\\app.py', reloading
+2025-03-26 23:18:30,916 - INFO -  * Restarting with stat
+2025-03-26 23:18:33,991 - INFO - Model accuracy: 0.98
+2025-03-26 23:18:34,026 - WARNING -  * Debugger is active!
+2025-03-26 23:18:34,033 - INFO -  * Debugger PIN: 488-374-298
+2025-03-26 23:19:53,024 - INFO - 127.0.0.1 - - [26/Mar/2025 23:19:53] "[36mGET / HTTP/1.1[0m" 304 -
+2025-03-26 23:21:19,650 - INFO - Processed 50 emails, found 10 spam
+2025-03-26 23:21:19,651 - INFO - 127.0.0.1 - - [26/Mar/2025 23:21:19] "POST /scan HTTP/1.1" 200 -
+2025-03-26 23:32:50,548 - INFO - 127.0.0.1 - - [26/Mar/2025 23:32:50] "[36mGET / HTTP/1.1[0m" 304 -
+2025-03-26 23:32:50,713 - INFO - 127.0.0.1 - - [26/Mar/2025 23:32:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-26 23:33:52,980 - ERROR - Scan failed: b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
+2025-03-26 23:33:52,982 - INFO - 127.0.0.1 - - [26/Mar/2025 23:33:52] "POST /scan HTTP/1.1" 200 -
+2025-03-26 23:35:02,609 - INFO - Processed 50 emails, found 10 spam
+2025-03-26 23:35:02,610 - INFO - 127.0.0.1 - - [26/Mar/2025 23:35:02] "POST /scan HTTP/1.1" 200 -
+2025-03-27 08:02:35,934 - INFO - Model accuracy: 0.98
+2025-03-27 08:02:35,972 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-27 08:02:35,972 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-27 08:02:35,974 - INFO -  * Restarting with stat
+2025-03-27 08:02:38,159 - INFO - Model accuracy: 0.98
+2025-03-27 08:02:38,172 - WARNING -  * Debugger is active!
+2025-03-27 08:02:38,201 - INFO -  * Debugger PIN: 488-374-298
+2025-03-27 08:07:06,003 - INFO - 127.0.0.1 - - [27/Mar/2025 08:07:06] "[36mGET / HTTP/1.1[0m" 304 -
+2025-03-27 08:07:06,138 - INFO - 127.0.0.1 - - [27/Mar/2025 08:07:06] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-27 08:08:20,982 - INFO - Processed 85 emails, found 25 spam
+2025-03-27 08:08:20,983 - INFO - 127.0.0.1 - - [27/Mar/2025 08:08:20] "POST /scan HTTP/1.1" 200 -
+2025-03-27 08:08:24,919 - INFO - Processed 95 emails, found 27 spam
+2025-03-27 08:08:24,921 - INFO - 127.0.0.1 - - [27/Mar/2025 08:08:24] "POST /scan HTTP/1.1" 200 -
