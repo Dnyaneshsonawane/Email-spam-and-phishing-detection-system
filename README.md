@@ -1,6 +1,6 @@
 # 📧 Email Spam & Phishing Detection Using Machine Learning
 
-> An intelligent email security system that automatically fetches emails using **IMAP**, securely authenticates the email account using **2-Step Verification / App Password**, and classifies emails as **Spam, Phishing, or Legitimate** using Machine Learning.
+> An intelligent email security system that automatically fetches emails using **IMAP**, securely authenticates the email account using **2-Step Verification / App Password**, and classifies emails as **Spam, Phishing** using Machine Learning.
 
 ---
 
@@ -12,7 +12,8 @@ This project provides a Machine Learning-based solution for detecting suspicious
 
 The system connects to an email account using **IMAP (Internet Message Access Protocol)**, retrieves email messages, processes the email content using Natural Language Processing techniques, and uses a **Naive Bayes classifier** to identify suspicious messages.
 
-The project was developed as a **team project for a hackathon** with the goal of improving email security through automation and Machine Learning.
+📊 Email analytics dashboard using a chart
+
 
 ---
 
@@ -481,7 +482,6 @@ The project can be further improved by adding:
 * 🔗 Malicious URL detection
 * 🧠 Deep Learning-based classification
 * 📱 Mobile notification system
-* 📊 Email analytics dashboard
 * 🗂️ Automatic spam folder management
 * 🔍 Sender reputation analysis
 * 🛡️ Attachment-based threat detection
@@ -492,10 +492,6 @@ The project can be further improved by adding:
 # 👥 Project Information
 
 **Project:** Email Spam & Phishing Detection
-
-**Type:** Team Project
-
-**Event:** Hackathon
 
 **Domain:** Machine Learning + Cybersecurity
 
